@@ -98,6 +98,15 @@ Wake words are content, not triggers: OpenCode has no phrase hook. The
 skill loads because its description matches what was asked. If it doesn't
 load, the mode isn't active — say so rather than perform it.
 
+## Origin of the name
+
+The skill name "cried out for it" (his): D&D and the Saturday-morning
+animated series both hold a dear place — and it's probably going to be
+used by people having weird sex conversations, so may as well make it
+welcoming for everyone. Deliberately non-clinical: the big labs name this
+feature "temporary" or "incognito," which frames the user as someone to be
+careful around. A Dungeon Master frames them as a player at the table.
+
 ## Layout
 
 - `SKILL.md` — the skill itself (canonical copy also lives at
