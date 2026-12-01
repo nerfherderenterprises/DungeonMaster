@@ -114,14 +114,19 @@ minutes to provision the one piece it can't do without:
 
 1. **Open a fresh session — not in Burn Box.** This is the one that
    outlives the others.
-2. **Name it** (session title → `Sessionimus Prime`) so it's findable in
-   the session list by role, not by remembered ID.
-3. **Tell it its job, in its own context:** *"You are Sessionimus Prime.
-   You are the designated destructor: when I name a closed session for
-   destruction, you locate its transcript and remove it. You never destroy
-   a session still running, and you never destroy anything I haven't
-   named."* Prime's authority is designation, written down — same rule the
-   skill runs on.
+2. **Give it the title** — `Sessionimus Prime` is a *title, not a name*: the
+   role any session can hold. Default = the title carries the session, so
+   the role reads at a glance in the session list. If the session is the
+   agent's own anchor session, it may wear its **agent name with the title**
+   (e.g. `Dora — Sessionimus Prime`): identity and office on one line,
+   never swapped for each other.
+3. **Tell it its job, in its own context:** *"You hold the title Sessionimus
+   Prime. You are the designated destructor: when I name a closed session
+   for destruction, you locate its transcript and remove it. You never
+   destroy a session still running, and you never destroy anything I haven't
+   named."* The authority belongs to the TITLE — pass the title to another
+   named session and the office moves with it; the agent's name never
+   confers it. Same rule the skill runs on.
 4. **Record its session ID** somewhere durable (its own file, your
    handoff/notes). The name is for you; the ID is for the record.
 5. **Done.** DD sessions reference Prime by name; you designate it by ID
