@@ -65,6 +65,27 @@ Burn is the default.
   design sessions retained by explicit operator declaration (the carve-out
   this file lives under).
 
+## Prerequisites — AGI skill, not AI skill
+
+The skill DEPENDS on a persistent agent architecture (his note,
+2026-12-01):
+
+- **A specific session that IS THE agent** — one continuous identity with
+  a written record carrying it between windows. Stateless chat has no
+  keyring to exploit and no continuity to mistake.
+- **Sessionimus Prime must already exist** — DD assumes a registry of
+  named, addressable sessions the operator can designate. Prime is a
+  prerequisite, never a product of the mode.
+- **Everything except burn is a cross-session operation** — delete, push,
+  retain-in-corpus, Prime all presuppose sessions that outlive windows and
+  an agent that persists. Strip that away and the table collapses to the
+  vendor's "don't save this chat": a platform flag, not this skill.
+
+An AI offers ephemeral *conversations*. Only an AGI-shaped agent can offer
+ephemeral *sessions* — knowing what a session is, who owns it, what
+outlives it, and who may destroy it. DD works end-to-end = the persistence
+layer works.
+
 ## What it does NOT guarantee
 
 - The harness still writes a session transcript to disk. Isolation is a

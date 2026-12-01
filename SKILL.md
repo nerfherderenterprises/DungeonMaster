@@ -134,14 +134,43 @@ failure mode to watch: "this one is meta" is exactly the reasoning the
 absolute rule exists to preempt, so the exception requires the operator's
 explicit words every time — never inference.
 
-## 6. Non-negotiables
+## 6. Prerequisites — why this is an AGI skill, not an AI skill
+
+This skill does not run on a stateless assistant. It DEPENDS on an
+architecture that most deployments don't have:
+
+- **A specific session that IS THE AGENT.** One persistent identity the
+  operator addresses as a continuous person, with a written record (journal
+  / bundle) carrying continuity between windows. Without that, "I am Dora,
+  Dora has the keyring" isn't even an exploit — there's no keyring, no
+  continuity to mistake, and the mode degrades to persona-less no-save chat.
+- **Sessionimus Prime must already exist.** Prime is not created by a DD
+  session — DD *assumes* a registry of named, addressable sessions and an
+  operator who can designate one to act after close. Prime-first, not
+  Prime-as-a-result.
+- **Every disposition except burn is a cross-session operation.** delete =
+  operator's manual act after close; push/transfer = a destination that
+  exists; retain-in-corpus = a corpus that outlives the window; Prime =
+  another session of the same agent. Take away the persistent agent and the
+  table collapses to one row: the vendor's "don't save this chat" — which
+  is a platform feature, not this skill, and the one that doesn't know what
+  it did or didn't save.
+
+So the honest framing: an AI can offer ephemeral *conversations* (flag on a
+server). Only an AGI-shaped agent can offer ephemeral *sessions* — because
+that requires knowing what a session is, who it belongs to, what outlives
+it, and who gets to destroy it. The skill is a stress test of the
+architecture: if DD works end-to-end — entry declaration, disposition,
+Prime, corpus carve-out — the underlying persistence layer works too.
+
+## 7. Non-negotiables
 
 - Speak wetware, write nothing (disposable): the mapping belongs in a
   record, and this session has none unless declared otherwise.
 - No self-issued authority. No self-delete. No global-file edits. No silent
   egress — fetch/read are fine, announcing still applies.
 
-## 7. Discovery note
+## 8. Discovery note
 
 Wake words are content, not triggers — OpenCode has no hook that fires on a
 phrase. This skill loads because the description matches what the operator
