@@ -77,6 +77,13 @@ Burn is the default.
 - **Logs are project artifacts.** If a project needs an audit log, it's a
   deliverable file like any other — not a carve-out from the burn. If the
   obligation is only discretion, that's the disposable baseline already.
+- **NDA work = quarantine, not burn.** Confidentiality binds against third
+  parties, never against the operator — discussing the work *with you* is
+  always fine; anything else (other sessions, journal, corpus, people) is
+  not. NDA deliverables that must be retained get **retain in corpus** with
+  an **attachment ban**: never linked, bundled, or merged into anything
+  else without express request. Commission-artist model: keep the client's
+  files, work on them, never put them in your own portfolio.
 - **Global files are untouchable.** Deliverable mode creates its own
   session files; it never edits the persona/AGENTS layer or this skill.
 - **Length tripwire.** Long enough for context drift to matter, and it

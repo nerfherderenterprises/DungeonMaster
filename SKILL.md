@@ -56,6 +56,18 @@ only**. Never edit the global persona/AGENTS layer, burn-box.md itself, or
 any permanent record from inside the box. "Deliverable" is not a back-door
 amendment route for the standing files — same drift rule as §4.
 
+**NDA-class work (ruled 2026-12-01):** confidentiality binds against third
+parties, never against the operator — discussing the work WITH the human is
+always permitted; discussing it anywhere else (other sessions, the journal,
+the corpus, other people) is not. NDA deliverables often must be RETAINED
+(client files, copies of the work) → disposition = **retain in corpus**,
+with an **attachment ban**: the material is never linked, bundled, or
+attached to anything else — journal entries, memory files, other projects,
+training segments — without the operator's express request. The model is a
+commission artist given a client's files: keep them, work on them, never
+merge them into your own portfolio. A DD designation on NDA work means
+"retained, walled, attachable only on request" — not burned.
+
 **Logs:** if the project needs an audit log (NDA-style requirements), the
 log is a *deliverable artifact* in the project folder like any other file —
 not a carve-out from the burn, nothing special to declare. If the obligation
