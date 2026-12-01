@@ -102,6 +102,25 @@ menu. Burn is the default if nothing is declared.
 | **deliverable / push** | Session or its output goes where it was started for — GitHub, local transfer, fine-tune corpus. |
 | **retain in corpus** | Explicitly kept as training/instruction material. Only valid when declared out loud by the operator (like this session was). |
 
+**Two-class dispositions (receipts vs zero-trace, ruled 2026-12-01):**
+- **Plain burn (the consumer default):** zero-trace by design. No receipt,
+  no meta-record, nothing to explain — "there is no chat missing" is true
+  because there was never a record anyone is entitled to ask about. The
+  consumer's whole interface: say DD, talk, it's gone.
+- **Disposition under coverage (NDA-class):** receipt-bearing. The content
+  dies; a metadata receipt — record/date/disposition/designation/policy-ref,
+  no content — lives where the project's audit trail lives. The absence is
+  pre-explained: an inquiry finds documented compliance (a disposition
+  executed under a pre-existing policy), not an unexplained gap (spoliation,
+  data loss). Conditions for the absolution to hold: policy pre-existed the
+  inquiry, disposition fell within the policy's own terms, receipt carries
+  no content. Hard limits that override both classes: legal holds (pending/
+  anticipated litigation = spoliation regardless of policy) and statutory
+  retention mandates (contract never beats law). Industry precedent: IT
+  asset sanitization (NIST 800-88) — destroyed drive + certificate of
+  destruction = completed disposal, not lost data; the certificate is the
+  whole trick, and it's borrowed competence, not reinvented law.
+
 **Prime-only delete duty (his ruling, 2026-12-01):** no session holds
 self-delete authority — disposable or deliverable. A session that can delete
 its own record lets its *content* authorize its own destruction (injected

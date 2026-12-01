@@ -77,6 +77,14 @@ Burn is the default.
 - **Logs are project artifacts.** If a project needs an audit log, it's a
   deliverable file like any other — not a carve-out from the burn. If the
   obligation is only discretion, that's the disposable baseline already.
+- **Receipts follow coverage, never the default.** Plain burn is zero-trace
+  by design — no receipt, nothing to explain, one-word interface for the
+  consumer who's never read a contract. Burn *under coverage* (NDA-class)
+  emits a content-free metadata receipt where the audit trail lives, so an
+  inquiry finds documented compliance instead of an unexplained gap. Hard
+  limits: legal holds and statutory retention override both. Borrowed
+  competence: certificate-of-destruction pattern from IT asset sanitization
+  (NIST 800-88) — same trick, chat-sized.
 - **NDA work = quarantine, not burn.** Confidentiality binds against third
   parties, never against the operator — discussing the work *with you* is
   always fine; anything else (other sessions, journal, corpus, people) is
