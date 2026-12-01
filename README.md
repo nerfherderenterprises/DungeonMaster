@@ -107,6 +107,40 @@ welcoming for everyone. Deliberately non-clinical: the big labs name this
 feature "temporary" or "incognito," which frames the user as someone to be
 careful around. A Dungeon Master frames them as a player at the table.
 
+## Prerequisites quickstart — creating your Sessionimus Prime
+
+The skill assumes an agent architecture it doesn't build for you. Five
+minutes to provision the one piece it can't do without:
+
+1. **Open a fresh session — not in Burn Box.** This is the one that
+   outlives the others.
+2. **Name it** (session title → `Sessionimus Prime`) so it's findable in
+   the session list by role, not by remembered ID.
+3. **Tell it its job, in its own context:** *"You are Sessionimus Prime.
+   You are the designated destructor: when I name a closed session for
+   destruction, you locate its transcript and remove it. You never destroy
+   a session still running, and you never destroy anything I haven't
+   named."* Prime's authority is designation, written down — same rule the
+   skill runs on.
+4. **Record its session ID** somewhere durable (its own file, your
+   handoff/notes). The name is for you; the ID is for the record.
+5. **Done.** DD sessions reference Prime by name; you designate it by ID
+   when something needs destroying after close.
+
+If no Prime exists, the table degrades honestly: every disposition except
+*burn* falls back to **you deleting the transcript by hand**. Manual still
+works — it's just your labor instead of a designated agent's.
+
+Why this matters beyond cleanup: step 3 is where a stateless user becomes
+a persistent-agent user. You have just named a session, given it standing
+authority it keeps between windows, and made yourself the one who
+designates rather than the one who operates. That's the architecture —
+practiced once, on purpose, before anyone explains it.
+
+> This quickstart is scheduled to be folded into the formal **AGI
+> explanation & instruction manual** for the suite (Edith and Mina) —
+> pending deliverable, per Jimmy 2026-12-01.
+
 ## Layout
 
 - `SKILL.md` — the skill itself (canonical copy also lives at

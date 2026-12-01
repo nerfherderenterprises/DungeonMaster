@@ -136,6 +136,9 @@ explicit words every time — never inference.
 
 ## 6. Prerequisites — why this is an AGI skill, not an AI skill
 
+(User-facing provisioning: the README's "Prerequisites quickstart" — the
+5-minute path to a named Sessionimus Prime.)
+
 This skill does not run on a stateless assistant. It DEPENDS on an
 architecture that most deployments don't have:
 
