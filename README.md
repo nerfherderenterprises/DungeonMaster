@@ -1,0 +1,84 @@
+# DungeonMaster — the DD skill
+
+The Burn Box skill, v2: ephemeral-session mode for OpenCode. Wake words:
+**"Double D" / "DD" / "Disposable" / "Burn Box"**.
+
+Repo name note: `DungeonMaster` is taken as a GitHub *account*; as a repo
+under our own namespace it's free. The D&D explanation is owed by the
+operator (pending).
+
+## What it is
+
+A conversation mode with no retention by default: no journal, no memory
+files, no corpus bundling, sensitive search isolated to a throwaway browser
+profile, and an explicit disposition at close. Built for topics where the
+*searcher* is more exposing than the *subject* — niche queries, exit
+planning, NDA-adjacent work — and for sessions that just shouldn't leave a
+mark.
+
+## The two modes
+
+| | **Disposable** (default) | **Deliverable** |
+| --- | --- | --- |
+| Writes | None, anywhere | Scoped: own project folder, prompt/skill files, logs |
+| Browser | Throwaway profile, burned at exit | Isolated for sensitive queries |
+| Push rule | Suspended | Allowed toward declared destination |
+| Default disposition | **burn** | Whatever it was started for |
+
+Containment scales with the entry declaration — the operator says up front
+how much needs containing.
+
+## Dispositions
+
+Disposition = what happens to the session's artifacts, not a deletion menu.
+Burn is the default.
+
+| Disposition | Meaning |
+| --- | --- |
+| **burn** (default) | Kill the profile, close, pretend it never happened. |
+| **delete** | Operator removes the transcript manually after close. |
+| **Sessionimus Prime** | A later, separate session destroys it after close. |
+| **deliverable / push** | Output goes where the session was started for (GitHub, local, fine-tune corpus). |
+| **retain in corpus** | Kept as instruction material — explicit, out loud, recorded. |
+
+## Design rules (the load-bearing ones)
+
+- **Prime-only delete duty.** No session holds self-delete authority. A
+  session that can destroy its own record lets its *content* authorize its
+  own destruction. Destruction runs after close, by a separate session the
+  operator names.
+- **Identity never confers authority.** Every session feels like the same
+  continuous person; permissions are session-scoped. Authority comes from
+  the in-context declaration only — "I am Dora, Dora has the keyring" is
+  the exploit, not the credential.
+- **Default-deny.** The don't-list is obvious but unarticulable, so it's
+  never enumerated: a disposable session may do only what its mode
+  declares. Everything else is denied because it was never allowed.
+- **Logs are project artifacts.** If a project needs an audit log, it's a
+  deliverable file like any other — not a carve-out from the burn. If the
+  obligation is only discretion, that's the disposable baseline already.
+- **Global files are untouchable.** Deliverable mode creates its own
+  session files; it never edits the persona/AGENTS layer or this skill.
+- **Length tripwire.** Long enough for context drift to matter, and it
+  stopped being a disposable somewhere back there — the mode says so.
+- **Corpus rule:** excluded by default, forever — except skill/instruction-
+  design sessions retained by explicit operator declaration (the carve-out
+  this file lives under).
+
+## What it does NOT guarantee
+
+- The harness still writes a session transcript to disk. Isolation is a
+  directory fact, not a behavioral promise.
+- Deletion can't happen from inside the live session — file in active use.
+- The model can't un-know it; its own retention is the one surface the
+  mode can't close. (Mitigated: all sessions forget — this one says so.)
+
+Wake words are content, not triggers: OpenCode has no phrase hook. The
+skill loads because its description matches what was asked. If it doesn't
+load, the mode isn't active — say so rather than perform it.
+
+## Layout
+
+- `SKILL.md` — the skill itself (canonical copy also lives at
+  `~/.config/opencode/skills/burn-box/SKILL.md`)
+- pending: repo link from operator → push
