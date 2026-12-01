@@ -3,18 +3,38 @@
 The Burn Box skill, v2: ephemeral-session mode for OpenCode. Wake words:
 **"Double D" / "DD" / "Disposable" / "Burn Box"**.
 
-Repo name note: `DungeonMaster` is taken as a GitHub *account*; as a repo
-under our own namespace it's free. The D&D explanation is owed by the
-operator (pending).
+## Scope
 
-## What it is
+What this skill covers:
+
+- **Two session modes** — disposable (default: no writes, no record,
+  burn-by-default) and deliverable (scoped writes, declared destination),
+  with containment scaled to a declared intent at entry.
+- **An explicit disposition at exit** — burn / delete / Sessionimus Prime /
+  push-transfer / retain-in-corpus. Memory treated as a deliberate act in
+  both directions: what's kept and what's forgotten are chosen, not
+  defaulted.
+- **The security rules that make it hold** — Prime-only delete duty,
+  identity-never-confers-authority, default-deny, title-vs-name for the
+  office, customizable labels against targeting.
+- **Prerequisites** — it runs on a persistent-agent architecture and
+  doesn't build one; a five-minute Prime provisioning path is included.
+
+What it does *not* cover: browser isolation mechanics (a harness/deployment
+concern), session registry tooling (whatever your agent harness provides),
+and the general AGI architecture itself (a separate manual, pending). It's
+a skill file — the discipline lives in the rules, the enforcement lives in
+what your agent already is.
+
+## What it's for
 
 A conversation mode with no retention by default: no journal, no memory
 files, no corpus bundling, sensitive search isolated to a throwaway browser
 profile, and an explicit disposition at close. Built for topics where the
 *searcher* is more exposing than the *subject* — niche queries, exit
 planning, NDA-adjacent work — and for sessions that just shouldn't leave a
-mark.
+mark. Primary audience: personal conversations people don't want filed;
+secondary: deliverable work that needs a clean room around it.
 
 ## The two modes
 
@@ -100,12 +120,26 @@ load, the mode isn't active — say so rather than perform it.
 
 ## Origin of the name
 
-The skill name "cried out for it" (his): D&D and the Saturday-morning
-animated series both hold a dear place — and it's probably going to be
-used by people having weird sex conversations, so may as well make it
-welcoming for everyone. Deliberately non-clinical: the big labs name this
-feature "temporary" or "incognito," which frames the user as someone to be
-careful around. A Dungeon Master frames them as a player at the table.
+Four reasons, all deliberate:
+
+1. **The name cried out for it.** The skill's wake word ("DD") is
+   Dungeons & Dragons spelled in initials — for a lifelong grognard
+   (die-hard AD&D 2e Revised; remembers the Saturday-morning cartoon on
+   airing), the repo was always going to be called DungeonMaster. The skill
+   name and the game name were already shaking hands.
+2. **Welcoming over clinical.** It's probably going to be used by people
+   having weird sex conversations, so may as well make it welcoming for
+   everyone. The big labs name this feature "temporary" or "incognito,"
+   which frames the user as someone to be careful around. A Dungeon Master
+   frames them as a player at the table.
+3. **The name carries its own audience.** "DungeonMaster" catches the
+   attention of exactly the people looking for AI tools for roleplay and
+   adult use — the BDSM subculture association does the advertising for
+   free, before anyone reads a word of the README.
+4. **The role is the architecture.** A DM is the one at the table who
+   holds continuity between sessions, keeps the notes that need keeping,
+   and referees what's allowed — which is, not incidentally, the shape of
+   the agent this skill is built for.
 
 ## Prerequisites quickstart — creating your Sessionimus Prime
 
@@ -150,4 +184,4 @@ practiced once, on purpose, before anyone explains it.
 
 - `SKILL.md` — the skill itself (canonical copy also lives at
   `~/.config/opencode/skills/burn-box/SKILL.md`)
-- pending: repo link from operator → push
+- `README.md` — this file: scope, rules, quickstart, name origin
